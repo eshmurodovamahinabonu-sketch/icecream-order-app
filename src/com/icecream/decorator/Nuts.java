@@ -1,7 +1,7 @@
 package com.icecream.decorator;
 
 import com.icecream.order.OrderCost;
-
+//decorator nuts
 public class Nuts extends OrderDecorator{
     private static final double PRICE = 0.70;
 

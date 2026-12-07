@@ -1,7 +1,7 @@
 package com.icecream.decorator;
 
 import com.icecream.order.OrderCost;
-// extra sprinkle decorator for the product
+// extra sprinkle decorator for ice_cream
 public class Sprinkles extends OrderDecorator{
     private static final double PRICE = 0.50; //the price is the same for sprinkles
 
