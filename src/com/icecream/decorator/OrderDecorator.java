@@ -1,7 +1,7 @@
 package com.icecream.decorator;
 
 import com.icecream.order.OrderCost;
-
+//abstract OrderDecorator is a base for other decorators
 public abstract class OrderDecorator implements OrderCost {
     protected final OrderCost wrapped;
 
