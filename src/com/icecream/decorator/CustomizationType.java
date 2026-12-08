@@ -25,6 +25,13 @@ public enum CustomizationType {
         return exclusiveGroup;
     }
 
+    public String getGroupForDisplay() {
+        if (exclusiveGroup == null) {
+            return "DECORATOR";
+        }
+        return exclusiveGroup;
+    }
+
     public boolean conflictsWith(CustomizationType other) {
         if (this == other) {
             return true;

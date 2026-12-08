@@ -16,6 +16,6 @@ public class ScheduledDelivery extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Scheduled delivery";
+        return super.getDescription() + " + Scheduled delivery ";
     }
 }

@@ -17,6 +17,6 @@ public class CaramelSauce extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Caramel Sauce";
+        return super.getDescription() + " + Caramel Sauce ";
     }
 }

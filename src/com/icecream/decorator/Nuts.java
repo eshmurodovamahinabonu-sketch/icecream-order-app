@@ -16,6 +16,6 @@ public class Nuts extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Nuts";
+        return super.getDescription() + " + Nuts ";
     }
 }

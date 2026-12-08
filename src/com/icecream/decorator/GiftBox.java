@@ -16,6 +16,6 @@ public class GiftBox extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Gift Box";
+        return super.getDescription() + " + Gift Box ";
     }
 }

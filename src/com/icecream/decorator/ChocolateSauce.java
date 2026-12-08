@@ -16,6 +16,6 @@ public class ChocolateSauce extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Chocolate Sauce";
+        return super.getDescription() + " + Chocolate Sauce ";
     }
 }

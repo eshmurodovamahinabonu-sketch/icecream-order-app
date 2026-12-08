@@ -16,6 +16,6 @@ public class Sprinkles extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + "+ Sprinkles";
+        return super.getDescription() + "+ Sprinkles ";
     }
 }

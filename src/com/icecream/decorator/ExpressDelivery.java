@@ -17,7 +17,7 @@ public class ExpressDelivery extends OrderDecorator{
 
     @Override
     public String getDescription() {
-        return super.getDescription() + " + Express delivery";
+        return super.getDescription() + " + Express delivery ";
 
 
 
