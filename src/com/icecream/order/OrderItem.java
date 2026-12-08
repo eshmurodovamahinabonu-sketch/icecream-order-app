@@ -25,7 +25,7 @@ public class OrderItem implements OrderCost {
         }
         for (CustomizationType applied: appliedTypes){
             if (applied.conflictsWith(type)){
-                System.out.println("You cannot add " + type.getLabel() + "together with " + applied.getLabel());
+                System.out.println("You cannot add " + type.getLabel() + " together with " + applied.getLabel());
                 return false;
             }
         }
