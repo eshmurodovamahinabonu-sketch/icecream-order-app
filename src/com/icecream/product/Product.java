@@ -1,6 +1,6 @@
 package com.icecream.product;
 
-import com.icecream.decorator.OrderCost;
+import com.icecream.order.OrderCost;
 
 public abstract class Product implements OrderCost {
     private final String name;
