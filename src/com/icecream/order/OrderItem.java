@@ -6,7 +6,7 @@ import com.icecream.product.Product;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
-
+// OrderItem has a Product and it remembers implemented customization type
 public class OrderItem implements OrderCost {
     private final Product product;
     private OrderCost current;
@@ -50,6 +50,7 @@ public class OrderItem implements OrderCost {
         return product;
     }
 
+    //adds price of current decorator
     @Override
     public double getCost() {
         return current.getCost();

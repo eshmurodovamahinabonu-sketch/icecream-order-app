@@ -5,8 +5,11 @@ import com.icecream.order.OrderCost;
 public abstract class OrderDecorator implements OrderCost {
     protected final OrderCost wrapped;
 
-    protected OrderDecorator(OrderCost wrapped){
-        this.wrapped = wrapped;
+    protected OrderDecorator(OrderCost base){
+        if (base == null){
+            throw new IllegalArgumentException("Wrapped item cannot be null");
+        }
+        this.wrapped = base;
     }
 
     @Override
@@ -17,5 +20,9 @@ public abstract class OrderDecorator implements OrderCost {
     @Override
     public String getDescription() {
         return wrapped.getDescription();
+    }
+
+    protected double roundTwoDecimals(double price){
+        return Math.round(price * 100.0)/ 100.0;
     }
 }

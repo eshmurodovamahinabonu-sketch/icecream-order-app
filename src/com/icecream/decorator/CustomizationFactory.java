@@ -1,22 +1,23 @@
 package com.icecream.decorator;
 
 import com.icecream.order.OrderCost;
-
+//Factory is creational pattern, and it creates the right decorator for a customization.
 public final class CustomizationFactory {
     private CustomizationFactory(){
 
     }
+    //wraps the base item in the decorator for the chosen one
     public static OrderCost apply (CustomizationType type, OrderCost base){
-        switch (type) {
-            case CHOCOLATE_SAUCE : return new ChocolateSauce(base);
-            case CARAMEL_SAUCE: return new CaramelSauce(base);
-            case SPRINKLES: return new Sprinkles(base);
-            case NUTS: return new Nuts(base);
-            case GIFT_BOX: return new GiftBox(base);
-            case EXPRESS_DELIVERY: return new ExpressDelivery(base);
-            case SCHEDULED_DELIVERY: return new ScheduledDelivery(base);
-            default: throw new IllegalArgumentException(" Unknown customization type :" + type);
-        }
+        return switch (type) {
+            case CHOCOLATE_SAUCE -> new ChocolateSauce(base);
+            case CARAMEL_SAUCE -> new CaramelSauce(base);
+            case SPRINKLES -> new Sprinkles(base);
+            case NUTS -> new Nuts(base);
+            case GIFT_BOX -> new GiftBox(base);
+            case EXPRESS_DELIVERY -> new ExpressDelivery(base);
+            case SCHEDULED_DELIVERY -> new ScheduledDelivery(base);
+            default -> throw new IllegalArgumentException(" Unknown customization type :" + type);
+        };
     }
 }
 

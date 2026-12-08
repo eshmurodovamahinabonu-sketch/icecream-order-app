@@ -1,7 +1,7 @@
 package com.icecream.decorator;
 
 import com.icecream.order.OrderCost;
-//Gift box t wrap the order
+//Gift box to wrap the order
 public class GiftBox extends OrderDecorator{
     private static final double PRICE = 2.00;
 
