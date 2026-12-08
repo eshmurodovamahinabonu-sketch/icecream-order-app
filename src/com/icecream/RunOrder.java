@@ -3,9 +3,12 @@ package com.icecream;
 import com.icecream.customer.Customer;
 import com.icecream.customer.ShippingAddress;
 import com.icecream.decorator.CustomizationType;
+import com.icecream.exception.InsufficientBalanceException;
 import com.icecream.notification.*;
 import com.icecream.order.Order;
 import com.icecream.order.OrderItem;
+import com.icecream.payment.BankCard;
+import com.icecream.payment.Payable;
 import com.icecream.product.ProductFactory;
 
 public class RunOrder {
@@ -68,6 +71,41 @@ public class RunOrder {
         System.out.println("Order total: $" + order.getTotal());
 
         System.out.println();
+
+        System.out.println("=== Paying with Bonus ===");
+        try {
+            order.pay(customer.getBonusBalance());
+        } catch (InsufficientBalanceException e) {
+            System.out.println("Cannot be paid by bonus balance: " + e.getMessage());
+
+        }
+        System.out.println("Status after failed payment: " + order.getStatus());
+        System.out.println(
+
+        );
+        System.out.println("=== Paying with band card ===");
+        Payable card = new BankCard("1234567887654321", 100.00);
+        try {
+            order.pay(card);
+        } catch (InsufficientBalanceException e) {
+            System.out.println("Order is not paid by card: " + e.getMessage());
+
+        }
+
+        System.out.println("Current order status: " + order.getStatus());
+        System.out.println("Bonus balance after 2% cashback: " + customer.getBonusBalance().getBalance());
+
+        try {
+            order.pay(card);
+        } catch (InsufficientBalanceException e){
+            System.out.println("Order cannot be paid twice: " + e.getMessage());
+
+        }
+
+        System.out.println();
+
+
+
 
 
 
