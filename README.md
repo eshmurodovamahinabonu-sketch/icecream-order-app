@@ -6,7 +6,7 @@ Java console application for ordering ice cream products with customizations, bu
 Ice cream shop ordering system. The user can order physical products (scoop ice cream, ice cream cake) and digital products (gift card, monthly pass), add customizations, pay in different ways and receive a notification about the order. 
 
 ## Main features
-- Order physical products (ScoopIceCream, Ice CreamCake) and digital products (GiftCard, MonthlyPass)
+- Order physical products (ScoopIceCream, IceCreamCake) and digital products (GiftCard, MonthlyPass)
 - Customize an order with caramel sauce, chocolate sauce, nuts, sprinkles, gift box, express delivery or scheduled delivery
 - The price and description update after every customization
 - Customer profile with a shipping address
@@ -14,7 +14,7 @@ Ice cream shop ordering system. The user can order physical products (scoop ice 
 - Cashback for payment methods that are eligible for it
 - A clear error message when the balance is not enough
 - Unique order number for every order
-- Notifications about the order by AMA, mobile app or web
+- Notifications about the order by SMS, mobile app or web
 
 ## Design patterns
 
@@ -38,7 +38,7 @@ Git log email: ikramovaparvina121@gmail.com
 ------Student 2------
 Student ID: 20384
 Git log username: Mahinabonu Eshmurodova
-Git log email: email:eshmurodovamahinabonu@gmail.com
+Git log email: eshmurodovamahinabonu@gmail.com
 
 ------Student 3------
 Student ID: 20284
@@ -57,7 +57,7 @@ Git log email: 00020284@wiut.uz , omonovae88@gmail.com
 - Main and RunOrder: entry points of the program
 
 ## Notes and assumptions
-- Java version: [17], built in IntelliJIDEA 
-- Run the program from the class [Main or RunOrder]
-- Prices are in [dollars, cents]
+- Java version: (17), built in IntelliJIDEA 
+- Run the program from the class (Main or RunOrder)
+- Prices are in (dollars, cents)
 - Payment, QuickPay and notifications are simulated, no real money or messages are sent
